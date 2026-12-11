@@ -59,10 +59,20 @@ mismatch between this file and your work is not.
 
 ## Where the work lives
 
-- **Repos:** [lmkirkpat/lancemk_msb341](https://github.com/lmkirkpat/lancemk_msb341), public,
-  shared with sdmurff
-- **Live:** Knack has no hosted version: the AE panel installs locally (`bash panel/install.sh`)
-- **Docs:** none outside this repo
+- **Repos:**
+  - [lmkirkpat/lancemk_msb341](https://github.com/lmkirkpat/lancemk_msb341), public, shared with
+    sdmurff: Knack (Sprints 1 to 5) and every sprint plan and review
+  - `lmkirkpat/operation-food-critic`, private: Operation Food Critic from Sprint 6 on, including
+    the prototype code, the peer-test write-ups and the revision round
+- **Live:**
+  - Operation Food Critic prototype (Sprint 6): https://food-critic-prototype.vercel.app. It opens
+    in Demo mode; add `#real` for Real mode.
+  - Knack has no hosted version: the AE panel installs locally (`bash panel/install.sh`)
+- **Designs:** the Sprint 6 Figma wireframe prototype,
+  https://www.figma.com/proto/ErSgLV2wOBzkWg3BxV3HuG/?node-id=15-38&starting-point-node-id=15%3A38
+- **Docs:** peer test 002 (a classmate's recorded session on the Vercel build) is written up in
+  the Operation Food Critic repo, `design/usability-tests/002-second-peer-test.md`. The recording
+  stays out of this public repo because it's the classmate's.
 
 ## What is in this repo
 
